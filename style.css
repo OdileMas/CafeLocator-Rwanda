@@ -1,0 +1,374 @@
+/* ===== GENERAL STYLES ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #fff9f5;
+  color: #2c2c2c;
+  line-height: 1.6;
+}
+.cafe-card, 
+.cafe-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 360px; /* force same height for all cards */
+}
+
+.cafe-card img, 
+.cafe-box img {
+  height: 150px; /* all images same height */
+  object-fit: cover; /* crop/fit images nicely */
+  border-radius: 10px;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+  background-color: #6f4e37;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #f7c59f;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: white;
+}
+
+.search-box input {
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: none;
+  outline: none;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+  background: url("images/kigali-coffee.jpg") center/cover no-repeat;
+  height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.45);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background-color: #f7c59f;
+  color: #2c2c2c;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: #ffe1c4;
+}
+
+/* ===== CAFÉS SECTION ===== */
+.cafes-section {
+  padding: 80px 60px;
+  text-align: center;
+}
+.cafes-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  padding: 40px;
+  justify-items: center;
+}
+
+.cafe-box {
+  background-color: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  width: 100%;
+  max-width: 280px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cafe-box:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+.cafe-box img {
+  width: 100%;
+  border-radius: 10px;
+  height: 180px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.cafe-box h3 {
+  color: #0077b6;
+  margin: 10px 0 5px;
+}
+
+.cafe-box a {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  color: white;
+  background-color: #0077b6;
+  padding: 8px 15px;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+.cafe-box a:hover {
+  background-color: #023e8a;
+}
+.cafes-section h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #6f4e37;
+}
+
+.cafe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.cafe-card {
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.cafe-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.cafe-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.cafe-card h3 {
+  color: #6f4e37;
+  margin: 15px 0 5px;
+}
+
+.cafe-card p {
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+.btn-small {
+  display: inline-block;
+  background-color: #6f4e37;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  text-decoration: none;
+  margin-bottom: 15px;
+  transition: background 0.3s;
+}
+
+.btn-small:hover {
+  background-color: #4e3620;
+}
+
+/* ===== ABOUT SECTION ===== */
+.about-section {
+  background-color: #f7c59f;
+  padding: 80px 60px;
+  text-align: center;
+  color: #2c2c2c;
+  border-radius: 40px 40px 0 0;
+}
+
+.about-section h2 {
+  margin-bottom: 20px;
+  color: #6f4e37;
+}
+
+/* ===== CONTACT SECTION ===== */
+.contact-section {
+  padding: 80px 60px;
+  text-align: center;
+}
+
+.contact-section h2 {
+  color: #6f4e37;
+  margin-bottom: 25px;
+}
+
+form {
+  max-width: 450px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form input, form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+form button {
+  background-color: #6f4e37;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+form button:hover {
+  background-color: #4e3620;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background-color: #6f4e37;
+  color: white;
+  text-align: center;
+  padding: 20px 10px;
+}
+
+.footer .social-links a {
+  color: #f7c59f;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer .social-links a:hover {
+  color: white;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .cafes-section, .about-section, .contact-section {
+    padding: 60px 20px;
+  }
+}
+/* === UNIFY STYLES FOR .cafe-card AND .cafe-box === */
+.cafe-card,
+.cafe-box {
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.cafe-card:hover,
+.cafe-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.cafe-card img,
+.cafe-box img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.cafe-card h3,
+.cafe-box h3 {
+  color: #6f4e37;
+  margin: 15px 0 5px;
+}
+
+.cafe-card p,
+.cafe-box p {
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+.cafe-card a,
+.cafe-box a {
+  display: inline-block;
+  background-color: #6f4e37;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  text-decoration: none;
+  margin-bottom: 15px;
+  transition: background 0.3s;
+}
+
+.cafe-card a:hover,
+.cafe-box a:hover {
+  background-color: #4e3620;
+}
